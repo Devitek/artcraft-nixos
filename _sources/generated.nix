@@ -40,18 +40,18 @@
   };
   deckcraft-aarch64-linux = {
     pname = "deckcraft-aarch64-linux";
-    version = "0.19.1";
+    version = "0.20.0";
     src = fetchurl {
-      url = "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-aarch64.tar.gz";
-      sha256 = "sha256-IOuNgoR+GonPwm61uATIQG5m4MZOK/xgEjb0rQRvayE=";
+      url = "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-aarch64.tar.gz";
+      sha256 = "sha256-8KZslkkEhNmc3NHCB57jeFUeRRcfEuHlS+s7g4e4/qQ=";
     };
   };
   deckcraft-x86_64-linux = {
     pname = "deckcraft-x86_64-linux";
-    version = "0.19.1";
+    version = "0.20.0";
     src = fetchurl {
-      url = "https://github.com/storytold/deckcraft/releases/download/v0.19.1/deckcraft-0.19.1-linux-x86_64.tar.gz";
-      sha256 = "sha256-7HWqrvEKbcSBP36/D3/Y+YBSDFs9BRuj12IEyeXXb+o=";
+      url = "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.tar.gz";
+      sha256 = "sha256-O6J2y5lLWYqiDfw9MqqjmgJd7qxZrquixVwSCwfZIMg=";
     };
   };
   designcraft-aarch64-linux = {
