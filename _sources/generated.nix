@@ -72,18 +72,18 @@
   };
   effectcraft-aarch64-linux = {
     pname = "effectcraft-aarch64-linux";
-    version = "0.25.1";
+    version = "0.26.0";
     src = fetchurl {
-      url = "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-aarch64.tar.gz";
-      sha256 = "sha256-pKlsjbdwMKsrLCQYNhrr70TtspeUtcBks7jIEenqpSM=";
+      url = "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-aarch64.tar.gz";
+      sha256 = "sha256-SpHPKKs5MXPl/uZdt9g7NcoL96wvqdEpQhdgPRKXP84=";
     };
   };
   effectcraft-x86_64-linux = {
     pname = "effectcraft-x86_64-linux";
-    version = "0.25.1";
+    version = "0.26.0";
     src = fetchurl {
-      url = "https://github.com/storytold/effectcraft/releases/download/v0.25.1/effectcraft-0.25.1-linux-x86_64.tar.gz";
-      sha256 = "sha256-byn/fgNZkJ/h2/b9PP2EMKA2I0m2EsXrLPyP7nueJ2A=";
+      url = "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.tar.gz";
+      sha256 = "sha256-0XYDXv1auwqLVeOHUEqpz3HQC0+9Vi0g9o+t9v7HN1c=";
     };
   };
   figcraft-aarch64-linux = {
