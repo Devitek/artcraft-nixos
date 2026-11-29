@@ -184,18 +184,18 @@
   };
   soundcraft-aarch64-linux = {
     pname = "soundcraft-aarch64-linux";
-    version = "0.20.1";
+    version = "0.21.0";
     src = fetchurl {
-      url = "https://github.com/storytold/soundcraft/releases/download/v0.20.1/soundcraft-0.20.1-linux-aarch64.tar.gz";
-      sha256 = "sha256-k8bG5eN8Dles6nYgH6rMd37Q97j7i4a6qnG7Vc/TPf0=";
+      url = "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-linux-aarch64.tar.gz";
+      sha256 = "sha256-gpWczIEt63joQdNiBH8YzWcxilSzmEx662ZQjlK2qeU=";
     };
   };
   soundcraft-x86_64-linux = {
     pname = "soundcraft-x86_64-linux";
-    version = "0.20.1";
+    version = "0.21.0";
     src = fetchurl {
-      url = "https://github.com/storytold/soundcraft/releases/download/v0.20.1/soundcraft-0.20.1-linux-x86_64.tar.gz";
-      sha256 = "sha256-yu/PhcTxE4cX1ZLTHOW+B/L8phbsNtY/rGdgze++KKk=";
+      url = "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-linux-x86_64.tar.gz";
+      sha256 = "sha256-hlwAQwX4cE/FVouUoo229s5cKAmgo840oC9iwH/az5g=";
     };
   };
   vectorcraft-aarch64-linux = {
