@@ -200,18 +200,18 @@
   };
   vectorcraft-aarch64-linux = {
     pname = "vectorcraft-aarch64-linux";
-    version = "0.25.0";
+    version = "0.24.1";
     src = fetchurl {
-      url = "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-linux-aarch64.tar.gz";
-      sha256 = "sha256-//N9Nkj00oonit6npTbYWo2fqD47Ny1lEnnF9DpUrGk=";
+      url = "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-linux-aarch64.tar.gz";
+      sha256 = "sha256-S5c1SJeJ0zbBykNEaJ60odSj8Lbo23+MBlnCTRBlNFU=";
     };
   };
   vectorcraft-x86_64-linux = {
     pname = "vectorcraft-x86_64-linux";
-    version = "0.25.0";
+    version = "0.24.1";
     src = fetchurl {
-      url = "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-linux-x86_64.tar.gz";
-      sha256 = "sha256-DXxbZnY2PmveT1XZDorSLiKXkOF7bvCGfErDGyB8QOA=";
+      url = "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-linux-x86_64.tar.gz";
+      sha256 = "sha256-oJBRQlL94UVJWsb8Zdb/ExHWmJmOV7pDTV0IlsPR+/o=";
     };
   };
   wordcraft-aarch64-linux = {
