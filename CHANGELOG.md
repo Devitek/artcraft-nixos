@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.65](https://github.com/Devitek/artcraft-nixos/compare/v0.1.64...v0.1.65) (2026-12-01)
+
+
+### Dependencies / version bumps
+
+* **deps:** update ArtCraft apps ([#173](https://github.com/Devitek/artcraft-nixos/issues/173)) ([1db1d56](https://github.com/Devitek/artcraft-nixos/commit/1db1d56c2f5e5b67a6c48d5d8b7bebc6b1d41ede))
+
 ## [0.1.64](https://github.com/Devitek/artcraft-nixos/compare/v0.1.63...v0.1.64) (2026-11-30)
 
 
