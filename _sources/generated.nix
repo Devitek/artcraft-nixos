@@ -152,18 +152,18 @@
   };
   pdfcraft-aarch64-linux = {
     pname = "pdfcraft-aarch64-linux";
-    version = "0.23.1";
+    version = "0.23.2";
     src = fetchurl {
-      url = "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-aarch64.tar.gz";
-      sha256 = "sha256-BMYQWVTC2G+aAZDPzcL6VKuqZQs3UpaSV696oUjWUKI=";
+      url = "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.tar.gz";
+      sha256 = "sha256-d6feDgc4kbYLR/EUrKKSdi/NmOeLTNtOsG+nQihO9fM=";
     };
   };
   pdfcraft-x86_64-linux = {
     pname = "pdfcraft-x86_64-linux";
-    version = "0.23.1";
+    version = "0.23.2";
     src = fetchurl {
-      url = "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.tar.gz";
-      sha256 = "sha256-y6K59CU47YCL0H46T1JtfrvXOj9pWwtdSSMu78jNlDU=";
+      url = "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.tar.gz";
+      sha256 = "sha256-gihdRb2cpFCsRTEyjUW7JfGmBjzpqO8+gMp2V46khX4=";
     };
   };
   photocraft-aarch64-linux = {
