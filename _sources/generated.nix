@@ -216,18 +216,18 @@
   };
   wordcraft-aarch64-linux = {
     pname = "wordcraft-aarch64-linux";
-    version = "0.19.1";
+    version = "0.20.0";
     src = fetchurl {
-      url = "https://github.com/storytold/wordcraft/releases/download/v0.19.1/wordcraft-0.19.1-linux-aarch64.tar.gz";
-      sha256 = "sha256-Y9iy4CDSQQALVls4bNBbuiLQuXxIS18RwJzGMeUXSco=";
+      url = "https://github.com/storytold/wordcraft/releases/download/v0.20.0/wordcraft-0.20.0-linux-aarch64.tar.gz";
+      sha256 = "sha256-T3VRz2OHg9xVHRP3dD7D8FqTAX4DVlR3HxKYK7kymR4=";
     };
   };
   wordcraft-x86_64-linux = {
     pname = "wordcraft-x86_64-linux";
-    version = "0.19.1";
+    version = "0.20.0";
     src = fetchurl {
-      url = "https://github.com/storytold/wordcraft/releases/download/v0.19.1/wordcraft-0.19.1-linux-x86_64.tar.gz";
-      sha256 = "sha256-7I2MwrkgSsA9E4DOyRDe/fLohQ2T6bh9YYTq/vYZaLQ=";
+      url = "https://github.com/storytold/wordcraft/releases/download/v0.20.0/wordcraft-0.20.0-linux-x86_64.tar.gz";
+      sha256 = "sha256-9gh+e0rjsezU75/p4y2xB8ojcXzs4aEbe2FA1B6nFq8=";
     };
   };
 }
