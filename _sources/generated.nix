@@ -88,18 +88,18 @@
   };
   figcraft-aarch64-linux = {
     pname = "figcraft-aarch64-linux";
-    version = "0.19.0";
+    version = "0.20.0";
     src = fetchurl {
-      url = "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.tar.gz";
-      sha256 = "sha256-crwzPGK/1TmX6CpObOAbvDCVSbJMPaI0X0jmlg6qwug=";
+      url = "https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-linux-aarch64.tar.gz";
+      sha256 = "sha256-wU2gKCK0mXdv5vfaI6LJCMpgN2IthvN+TiWj4xbWePo=";
     };
   };
   figcraft-x86_64-linux = {
     pname = "figcraft-x86_64-linux";
-    version = "0.19.0";
+    version = "0.20.0";
     src = fetchurl {
-      url = "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.tar.gz";
-      sha256 = "sha256-/WQOezr4GlqGYcgI81POTwkC0uBa8RH2Gvno1gNDO2A=";
+      url = "https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-linux-x86_64.tar.gz";
+      sha256 = "sha256-+UrJTUQV7VPYgHIH2cxFBhYv7H3VeAnEoZkERX8q+CY=";
     };
   };
   filmcraft-aarch64-linux = {
