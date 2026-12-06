@@ -168,18 +168,18 @@
   };
   photocraft-aarch64-linux = {
     pname = "photocraft-aarch64-linux";
-    version = "0.24.0";
+    version = "0.23.1";
     src = fetchurl {
-      url = "https://github.com/storytold/photocraft/releases/download/v0.24.0/photocraft-0.24.0-linux-aarch64.tar.gz";
-      sha256 = "sha256-FppuFt7ypUCyiiBJLOCaQ0F7BPqdvFkenl1/gX/dVsk=";
+      url = "https://github.com/storytold/photocraft/releases/download/v0.23.1/photocraft-0.23.1-linux-aarch64.tar.gz";
+      sha256 = "sha256-/MgcOK5ixy+p9P0ew9GDlkk7omFmJ5LWmVzDWQXOcdI=";
     };
   };
   photocraft-x86_64-linux = {
     pname = "photocraft-x86_64-linux";
-    version = "0.24.0";
+    version = "0.23.1";
     src = fetchurl {
-      url = "https://github.com/storytold/photocraft/releases/download/v0.24.0/photocraft-0.24.0-linux-x86_64.tar.gz";
-      sha256 = "sha256-yoz4NL1Akru+leqvFjz4N9Jq68gqmobVKZe84PRjur8=";
+      url = "https://github.com/storytold/photocraft/releases/download/v0.23.1/photocraft-0.23.1-linux-x86_64.tar.gz";
+      sha256 = "sha256-Q4Ou9noHzDcK0lCm7WABUgXT5sRj+vP/Sw9nuBeMz8g=";
     };
   };
   soundcraft-aarch64-linux = {
