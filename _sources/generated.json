@@ -188,11 +188,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-TsrJXPaRYrzx1uG0dC/5cXVCVaK06td1TqwiKN8g2n4=",
+            "sha256": "sha256-HUkEE2Jg3FZtxzNafX8sEBulL0Vayh5D9FwmUdwpZDI=",
             "type": "url",
-            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.tar.gz"
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-aarch64.tar.gz"
         },
-        "version": "0.21.0"
+        "version": "0.21.1"
     },
     "filmcraft-x86_64-linux": {
         "cargoLock": null,
@@ -203,11 +203,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-QCP4yGTuK/m2YxnNW25xnmbF9JuJJyCueL9iJTr4050=",
+            "sha256": "sha256-iZ6ILgsJ7Lt/OQOzurxh53T7nFFwdOPwxHr7G5G5oXI=",
             "type": "url",
-            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.tar.gz"
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-x86_64.tar.gz"
         },
-        "version": "0.21.0"
+        "version": "0.21.1"
     },
     "gridcraft-aarch64-linux": {
         "cargoLock": null,
