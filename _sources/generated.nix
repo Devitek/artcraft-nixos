@@ -24,18 +24,18 @@
   };
   craft-anything-aarch64-linux = {
     pname = "craft-anything-aarch64-linux";
-    version = "0.6.1";
+    version = "0.7.0";
     src = fetchurl {
-      url = "https://github.com/storytold/craft-anything/releases/download/v0.6.1/craft-anything-0.6.1-linux-aarch64.tar.gz";
-      sha256 = "sha256-tCVayAbipZi5/G26To7SGQ5Juq/S9o3X4DfzKU5HKUE=";
+      url = "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-linux-aarch64.tar.gz";
+      sha256 = "sha256-ZXjpKgdJ3e8oqX6sk/elLXPoWZkys0ycCgsMkaPQxqk=";
     };
   };
   craft-anything-x86_64-linux = {
     pname = "craft-anything-x86_64-linux";
-    version = "0.6.1";
+    version = "0.7.0";
     src = fetchurl {
-      url = "https://github.com/storytold/craft-anything/releases/download/v0.6.1/craft-anything-0.6.1-linux-x86_64.tar.gz";
-      sha256 = "sha256-g+wHMMkRfzmRIrMVxj7Uw6jTGsVb3ddMuLM80vdu9wQ=";
+      url = "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-linux-x86_64.tar.gz";
+      sha256 = "sha256-hB6ZZxZt+DQT8DZCw2dxb9Pw8BddWz3IYX1eeVArnfU=";
     };
   };
   deckcraft-aarch64-linux = {
