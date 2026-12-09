@@ -308,11 +308,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-FRDW0RVRT4xDqTUnbQRVjprBCcQrA6gPMoJJljMbk+o=",
+            "sha256": "sha256-htK77ervmt86yRRZuvKgCLP+DIKknDdu9rjWWoN9zcs=",
             "type": "url",
-            "url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.tar.gz"
+            "url": "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-linux-aarch64.tar.gz"
         },
-        "version": "0.24.3"
+        "version": "0.24.4"
     },
     "photocraft-x86_64-linux": {
         "cargoLock": null,
@@ -323,11 +323,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-uDRL18e5j9s841iulzs5q9Mdp+lECJRqYi5ynDsqblc=",
+            "sha256": "sha256-/MrB2ksEp+hRsgWo2rPAt+X/htvqLZqU82H+7biMWXM=",
             "type": "url",
-            "url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.tar.gz"
+            "url": "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-linux-x86_64.tar.gz"
         },
-        "version": "0.24.3"
+        "version": "0.24.4"
     },
     "soundcraft-aarch64-linux": {
         "cargoLock": null,
