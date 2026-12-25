@@ -136,18 +136,18 @@
   };
   lightcraft-aarch64-linux = {
     pname = "lightcraft-aarch64-linux";
-    version = "0.23.0";
+    version = "0.24.0";
     src = fetchurl {
-      url = "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-aarch64.tar.gz";
-      sha256 = "sha256-FqXwA/MgePHWJql5aJ3fA0bAnqL07jdyKNrFfR9vZdU=";
+      url = "https://github.com/storytold/lightcraft/releases/download/v0.24.0/lightcraft-0.24.0-linux-aarch64.tar.gz";
+      sha256 = "sha256-dMQUE7aGg3jyW6YK90PbcKXA67TVi+n5ew6EQbAuDMk=";
     };
   };
   lightcraft-x86_64-linux = {
     pname = "lightcraft-x86_64-linux";
-    version = "0.23.0";
+    version = "0.24.0";
     src = fetchurl {
-      url = "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-x86_64.tar.gz";
-      sha256 = "sha256-Io4UjZj478Of92K1Jm1ErqZaMCd4AY+HG2F8XOAX8Ws=";
+      url = "https://github.com/storytold/lightcraft/releases/download/v0.24.0/lightcraft-0.24.0-linux-x86_64.tar.gz";
+      sha256 = "sha256-01AVS4DZ8osD8/ffPT0lLEJaWTQAX87iOu1tFglzn4c=";
     };
   };
   pdfcraft-aarch64-linux = {
